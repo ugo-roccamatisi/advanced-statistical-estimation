@@ -1,6 +1,6 @@
 # Advanced statistical estimation: Monte Carlo, MCMC and variational inference
 
-Four labs from the Advanced Statistical Estimation course at Centrale Lille, going from sampling random variables to Bayesian inference: Monte Carlo methods, a Metropolis-Hastings sampler, a Gibbs sampler for the Bayesian LASSO, and variational inference in Latent Dirichlet Allocation.
+Four labs of the Advanced Statistical Estimation course at Centrale Lille, worked through as self-study, going from sampling random variables to Bayesian inference: Monte Carlo methods, a Metropolis-Hastings sampler, a Gibbs sampler for the Bayesian LASSO, and variational inference in Latent Dirichlet Allocation.
 
 ![Metropolis-Hastings chain and posterior distribution of a Bayesian logistic regression](docs/mcmc-posterior.png)
 
@@ -44,7 +44,7 @@ Open each notebook from its own folder and run the cells in order. All outputs a
 
 ## Context
 
-Coursework for the Advanced Statistical Estimation course, Centrale Lille. The lab statements were provided by the teaching staff; the answers, code and analysis are my own. The two reference papers are included for convenience and remain the property of their authors. More on my [portfolio](https://ugo-roccamatisi.github.io).
+Self-study based on the Advanced Statistical Estimation course material, Centrale Lille. The lab statements come from the course; the answers, code and analysis are my own. The two reference papers are included for convenience and remain the property of their authors. More on my [portfolio](https://ugo-roccamatisi.github.io).
 
 ## Gallery
 
