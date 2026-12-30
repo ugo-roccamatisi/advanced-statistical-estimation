@@ -2,6 +2,8 @@
 
 Four labs of the Advanced Statistical Estimation course at Centrale Lille, worked through as self-study, going from sampling random variables to Bayesian inference: Monte Carlo methods, a Metropolis-Hastings sampler, a Gibbs sampler for the Bayesian LASSO, and variational inference in Latent Dirichlet Allocation.
 
+**Report (in French, 3 pages): [report/report_bayesian_statistics.pdf](report/report_bayesian_statistics.pdf)**
+
 ![Metropolis-Hastings chain and posterior distribution of a Bayesian logistic regression](docs/mcmc-posterior.png)
 
 ## Highlights
