@@ -31,6 +31,7 @@ Four labs of the Advanced Statistical Estimation course at Centrale Lille, worke
 ├── lab2/lab2.ipynb
 ├── lab3/lab3.ipynb
 ├── lab4/lab4.ipynb             # 20 Newsgroups is downloaded by scikit-learn on first run
+├── report/                     # Report (PDF, in French)
 ├── docs/                       # Figures used in this README
 └── requirements.txt
 ```
@@ -46,7 +47,7 @@ Open each notebook from its own folder and run the cells in order. All outputs a
 
 ## Context
 
-Self-study based on the Advanced Statistical Estimation course material, Centrale Lille. The lab statements come from the course; the answers, code and analysis are my own. The two reference papers are included for convenience and remain the property of their authors. More on my [portfolio](https://ugo-roccamatisi.github.io).
+Self-study based on the Advanced Statistical Estimation course material, Centrale Lille. The lab statements come from the course; the answers, code and analysis are my own. More on my [portfolio](https://ugo-roccamatisi.github.io).
 
 ## Gallery
 
